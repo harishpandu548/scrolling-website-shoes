@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(python3 -c ' *)",
+      "Bash(certutil -hashfile \"public/images/shoe_images/airforce/1.jpg\" MD5)",
+      "Bash(certutil -hashfile \"public/images/shoe_images/shoes_images/1.jpg\" MD5)",
+      "Bash(npm run *)",
+      "Bash(certutil -hashfile public/images/shoe_images/__TRACKED_VAR__/1.jpg MD5)"
+    ]
+  }
+}
